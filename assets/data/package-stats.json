@@ -5,10 +5,10 @@
     "github_stars": 8,
     "latest_release": "v0.8.2",
     "release_date": "2026-11-18T15:24:40Z",
-    "pypi_downloads_week": 552,
-    "pypi_downloads_month": 4091,
-    "conda_forge_downloads_total": 33255,
-    "last_updated": "2026-11-23T09:54:31.875089Z"
+    "pypi_downloads_week": 304,
+    "pypi_downloads_month": 2831,
+    "conda_forge_downloads_total": 33323,
+    "last_updated": "2026-11-30T10:42:34.687764Z"
   },
   {
     "name": "asimov-pycbc",
@@ -19,7 +19,7 @@
     "pypi_downloads_week": 0,
     "pypi_downloads_month": 0,
     "conda_forge_downloads_total": 0,
-    "last_updated": "2026-11-23T09:54:32.829802Z"
+    "last_updated": "2026-11-30T10:42:35.573919Z"
   },
   {
     "name": "asimov-cogwheel",
@@ -27,10 +27,10 @@
     "github_stars": 0,
     "latest_release": "v0.1.1",
     "release_date": "2025-04-03T08:43:47Z",
-    "pypi_downloads_week": 3,
-    "pypi_downloads_month": 31,
+    "pypi_downloads_week": 37,
+    "pypi_downloads_month": 58,
     "conda_forge_downloads_total": 0,
-    "last_updated": "2026-11-23T09:54:33.945474Z"
+    "last_updated": "2026-11-30T10:42:36.347065Z"
   },
   {
     "name": "asimov-lalinference",
@@ -38,10 +38,10 @@
     "github_stars": 0,
     "latest_release": "v0.1.0",
     "release_date": "2026-08-17T07:34:12Z",
-    "pypi_downloads_week": 8,
-    "pypi_downloads_month": 32,
+    "pypi_downloads_week": 42,
+    "pypi_downloads_month": 68,
     "conda_forge_downloads_total": 0,
-    "last_updated": "2026-11-23T09:54:34.881058Z"
+    "last_updated": "2026-11-30T10:42:37.061223Z"
   },
   {
     "name": "asimov-gwdata",
@@ -49,10 +49,10 @@
     "github_stars": 0,
     "latest_release": null,
     "release_date": null,
-    "pypi_downloads_week": 173,
-    "pypi_downloads_month": 1569,
-    "conda_forge_downloads_total": 31875,
-    "last_updated": "2026-11-23T09:54:35.934536Z"
+    "pypi_downloads_week": 217,
+    "pypi_downloads_month": 1136,
+    "conda_forge_downloads_total": 31910,
+    "last_updated": "2026-11-30T10:42:37.815516Z"
   },
   {
     "name": "asimov-bayeswave",
@@ -60,10 +60,10 @@
     "github_stars": 0,
     "latest_release": "v0.3.0",
     "release_date": "2026-09-30T09:38:04Z",
-    "pypi_downloads_week": 81,
-    "pypi_downloads_month": 928,
+    "pypi_downloads_week": 132,
+    "pypi_downloads_month": 698,
     "conda_forge_downloads_total": 0,
-    "last_updated": "2026-11-23T09:54:37.072012Z"
+    "last_updated": "2026-11-30T10:42:38.441823Z"
   },
   {
     "name": "asimov-pyomicron",
@@ -74,7 +74,7 @@
     "pypi_downloads_week": 0,
     "pypi_downloads_month": 0,
     "conda_forge_downloads_total": 0,
-    "last_updated": "2026-11-23T09:54:38.144975Z"
+    "last_updated": "2026-11-30T10:42:39.093264Z"
   },
   {
     "name": "asimov-pesummary",
@@ -82,10 +82,10 @@
     "github_stars": 0,
     "latest_release": "v0.2.1",
     "release_date": "2026-11-04T13:01:22Z",
-    "pypi_downloads_week": 24,
-    "pypi_downloads_month": 431,
+    "pypi_downloads_week": 99,
+    "pypi_downloads_month": 447,
     "conda_forge_downloads_total": 0,
-    "last_updated": "2026-11-23T09:54:39.007345Z"
+    "last_updated": "2026-11-30T10:42:39.777262Z"
   },
   {
     "name": "minke",
@@ -93,10 +93,10 @@
     "github_stars": 9,
     "latest_release": "v2.3.0",
     "release_date": "2026-10-02T13:30:10Z",
-    "pypi_downloads_week": 9,
-    "pypi_downloads_month": 47,
+    "pypi_downloads_week": 24,
+    "pypi_downloads_month": 59,
     "conda_forge_downloads_total": 0,
-    "last_updated": "2026-11-23T09:54:39.846785Z"
+    "last_updated": "2026-11-30T10:42:40.326857Z"
   },
   {
     "name": "asimov-gracedb",
@@ -107,6 +107,6 @@
     "pypi_downloads_week": 0,
     "pypi_downloads_month": 0,
     "conda_forge_downloads_total": 0,
-    "last_updated": "2026-11-23T09:54:40.924694Z"
+    "last_updated": "2026-11-30T10:42:41.043606Z"
   }
 ]
