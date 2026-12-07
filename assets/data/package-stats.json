@@ -3,12 +3,12 @@
     "name": "asimov",
     "github_repo": "etive-io/asimov",
     "github_stars": 8,
-    "latest_release": "v0.8.2",
-    "release_date": "2026-11-18T15:24:40Z",
-    "pypi_downloads_week": 304,
-    "pypi_downloads_month": 2831,
-    "conda_forge_downloads_total": 33323,
-    "last_updated": "2026-11-30T10:42:34.687764Z"
+    "latest_release": "v0.8.3",
+    "release_date": "2026-12-03T20:28:40Z",
+    "pypi_downloads_week": 1047,
+    "pypi_downloads_month": 2649,
+    "conda_forge_downloads_total": 33393,
+    "last_updated": "2026-12-07T10:37:51.153904Z"
   },
   {
     "name": "asimov-pycbc",
@@ -19,7 +19,7 @@
     "pypi_downloads_week": 0,
     "pypi_downloads_month": 0,
     "conda_forge_downloads_total": 0,
-    "last_updated": "2026-11-30T10:42:35.573919Z"
+    "last_updated": "2026-12-07T10:37:52.043732Z"
   },
   {
     "name": "asimov-cogwheel",
@@ -27,10 +27,10 @@
     "github_stars": 0,
     "latest_release": "v0.1.1",
     "release_date": "2025-04-03T08:43:47Z",
-    "pypi_downloads_week": 37,
-    "pypi_downloads_month": 58,
+    "pypi_downloads_week": 9,
+    "pypi_downloads_month": 53,
     "conda_forge_downloads_total": 0,
-    "last_updated": "2026-11-30T10:42:36.347065Z"
+    "last_updated": "2026-12-07T10:37:53.287098Z"
   },
   {
     "name": "asimov-lalinference",
@@ -38,10 +38,10 @@
     "github_stars": 0,
     "latest_release": "v0.1.0",
     "release_date": "2026-08-17T07:34:12Z",
-    "pypi_downloads_week": 42,
-    "pypi_downloads_month": 68,
+    "pypi_downloads_week": 13,
+    "pypi_downloads_month": 70,
     "conda_forge_downloads_total": 0,
-    "last_updated": "2026-11-30T10:42:37.061223Z"
+    "last_updated": "2026-12-07T10:37:54.175998Z"
   },
   {
     "name": "asimov-gwdata",
@@ -49,10 +49,10 @@
     "github_stars": 0,
     "latest_release": null,
     "release_date": null,
-    "pypi_downloads_week": 217,
-    "pypi_downloads_month": 1136,
-    "conda_forge_downloads_total": 31910,
-    "last_updated": "2026-11-30T10:42:37.815516Z"
+    "pypi_downloads_week": 308,
+    "pypi_downloads_month": 966,
+    "conda_forge_downloads_total": 31969,
+    "last_updated": "2026-12-07T10:37:55.416391Z"
   },
   {
     "name": "asimov-bayeswave",
@@ -60,10 +60,10 @@
     "github_stars": 0,
     "latest_release": "v0.3.0",
     "release_date": "2026-09-30T09:38:04Z",
-    "pypi_downloads_week": 132,
-    "pypi_downloads_month": 698,
+    "pypi_downloads_week": 288,
+    "pypi_downloads_month": 659,
     "conda_forge_downloads_total": 0,
-    "last_updated": "2026-11-30T10:42:38.441823Z"
+    "last_updated": "2026-12-07T10:37:56.381030Z"
   },
   {
     "name": "asimov-pyomicron",
@@ -74,18 +74,18 @@
     "pypi_downloads_week": 0,
     "pypi_downloads_month": 0,
     "conda_forge_downloads_total": 0,
-    "last_updated": "2026-11-30T10:42:39.093264Z"
+    "last_updated": "2026-12-07T10:37:57.312609Z"
   },
   {
     "name": "asimov-pesummary",
     "github_repo": "etive-io/asimov-pesummary",
     "github_stars": 0,
-    "latest_release": "v0.2.1",
-    "release_date": "2026-11-04T13:01:22Z",
-    "pypi_downloads_week": 99,
-    "pypi_downloads_month": 447,
+    "latest_release": "v0.2.2",
+    "release_date": "2026-12-03T14:42:26Z",
+    "pypi_downloads_week": 288,
+    "pypi_downloads_month": 475,
     "conda_forge_downloads_total": 0,
-    "last_updated": "2026-11-30T10:42:39.777262Z"
+    "last_updated": "2026-12-07T10:37:58.228423Z"
   },
   {
     "name": "minke",
@@ -93,10 +93,10 @@
     "github_stars": 9,
     "latest_release": "v2.3.0",
     "release_date": "2026-10-02T13:30:10Z",
-    "pypi_downloads_week": 24,
-    "pypi_downloads_month": 59,
+    "pypi_downloads_week": 53,
+    "pypi_downloads_month": 101,
     "conda_forge_downloads_total": 0,
-    "last_updated": "2026-11-30T10:42:40.326857Z"
+    "last_updated": "2026-12-07T10:37:59.162696Z"
   },
   {
     "name": "asimov-gracedb",
@@ -107,6 +107,6 @@
     "pypi_downloads_week": 0,
     "pypi_downloads_month": 0,
     "conda_forge_downloads_total": 0,
-    "last_updated": "2026-11-30T10:42:41.043606Z"
+    "last_updated": "2026-12-07T10:38:00.115923Z"
   }
 ]
